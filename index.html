@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyCare Studio | Official Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="#home"><img src="logo.jpg" alt="MyCare Logo" class="logo-img"></a></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#book" class="btn-nav">Book Now</a>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-text">
+            <h1>Your Self-Care <br><span>and Beauty Destination</span></h1>
+            <p>Experience high-quality treatments tailored for your confidence and relaxation.</p>
+            <div class="hero-btns">
+                <a href="#book" class="btn-gold">Book Appointment</a>
+                <a href="#services" class="btn-outline">View Services</a>
+            </div>
+            <div class="hero-features">
+                <div class="feature-badge"><i class="fas fa-star"></i> Affordable Prices</div>
+                <div class="feature-badge"><i class="fas fa-shield-alt"></i> Safe & Certified</div>
+                <div class="feature-badge"><i class="fas fa-clock"></i> Flexible Schedule</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Promotional Highlights Section -->
+    <section class="promo-highlights">
+        <div class="promo-grid">
+            <div class="promo-card">
+                <div class="promo-icon"><i class="fas fa-percentage"></i></div>
+                <h3>Special Promos</h3>
+                <p>Get 5+1 FREE sessions on all treatment packages</p>
+            </div>
+            <div class="promo-card">
+                <div class="promo-icon"><i class="fas fa-tags"></i></div>
+                <h3>Bundle Deals</h3>
+                <p>Save more with our combo packages starting at ₱899</p>
+            </div>
+            <div class="promo-card">
+                <div class="promo-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3>Easy Booking</h3>
+                <p>Book online with 20% GCash down payment</p>
+            </div>
+            <div class="promo-card">
+                <div class="promo-icon"><i class="fas fa-award"></i></div>
+                <h3>Quality Service</h3>
+                <p>Certified professionals & premium equipment</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-modern">
+        <div class="about-grid">
+            <div class="about-img-box">
+                <img src="" alt="Studio Image">
+                <div class="promo-badge">Open Daily 9AM-7PM</div>
+            </div>
+            <div class="about-text-box">
+                <span class="section-tag">About Us</span>
+                <h2>Why Choose MyCare Studio?</h2>
+                <p>MyCare Studio is your trusted self-care destination offering high-quality beauty and wellness services. Our goal is to help you feel confident, refreshed, and empowered.</p>
+                <div class="benefits-list">
+                    <div class="benefit-item"><i class="fas fa-check-circle"></i> Affordable pricing for everyone</div>
+                    <div class="benefit-item"><i class="fas fa-check-circle"></i> Professional & certified staff</div>
+                    <div class="benefit-item"><i class="fas fa-check-circle"></i> Modern equipment & techniques</div>
+                    <div class="benefit-item"><i class="fas fa-check-circle"></i> Flexible payment options</div>
+                    <div class="benefit-item"><i class="fas fa-check-circle"></i> Clean & relaxing environment</div>
+                    <div class="benefit-item"><i class="fas fa-check-circle"></i> Convenient location in Rosario</div>
+                </div>
+                <a href="#book" class="btn-gold" style="margin-top: 20px; display: inline-block;">Book Your Appointment Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-modern">
+        <div class="section-header">
+            <span class="section-tag">Our Menu</span>
+            <h2>Services & Pricing</h2>
+            <p style="color: var(--gold); font-weight: 500; margin-top: 10px;">✨ Enjoy our exclusive promos and deals. ✨</p>
+            <div class="promo-alert">
+                <i class="fas fa-gift"></i> Special Offer: All packages include 5+1 FREE sessions! Limited slots available daily.
+            </div>
+        </div>
+
+        <div class="service-menu-container">
+            <div class="service-tabs">
+                <button class="tab-btn active" onclick="openTab(event, 'diode')">Diode Hair Removal</button>
+                <button class="tab-btn" onclick="openTab(event, 'whitening')">Whitening & Others</button>
+                <button class="tab-btn" onclick="openTab(event, 'facial')">Facials</button>
+                <button class="tab-btn" onclick="openTab(event, 'slimming')">Slimming</button>
+                <button class="tab-btn" onclick="openTab(event, 'nails')">Nails & Lashes</button>
+                <button class="tab-btn" onclick="openTab(event, 'hair')">Hair Packages</button>
+                <button class="tab-btn" onclick="openTab(event, 'protein')">Protein Straightbond</button>
+            </div>
+
+            <div id="diode" class="tab-content active">
+                <div class="tab-grid">
+                    <div class="tab-img" style="background-image: url('')"></div>
+                    <div class="price-list">
+                        <div class="price-item"><span>Underarm Hair Removal <br><small>(5+1 FREE SESSIONS)</small> - ₱2,000</span> <button class="btn-book-sm" onclick="preSelect('DIODE Hair Removal', 'Underarm Diode', 2000)">Book</button></div>
+                        <div class="price-item"><span>Beard & Upper Lip <br><small>(5+1 FREE SESSIONS)</small> - ₱2,500</span> <button class="btn-book-sm" onclick="preSelect('DIODE Hair Removal', 'Beard Area & Upper Lip Diode', 2500)">Book</button></div>
+                        <div class="price-item"><span>Half Legs Hair Removal <br><small>(5+1 FREE SESSIONS)</small> - ₱2,000</span> <button class="btn-book-sm" onclick="preSelect('DIODE Hair Removal', 'Half Legs Diode', 2000)">Book</button></div>
+                        <div class="price-item"><span>Whole Legs Hair Removal <br><small>(5+1 FREE SESSIONS)</small> - ₱5,000</span> <button class="btn-book-sm" onclick="preSelect('DIODE Hair Removal', 'Whole Legs Diode', 5000)">Book</button></div>
+                        <div class="price-item"><span>Brazilian Hair Removal <br><small>(5+1 FREE SESSIONS)</small> - ₱3,750</span> <button class="btn-book-sm" onclick="preSelect('DIODE Hair Removal', 'Brazilian Diode', 3750)">Book</button></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="whitening" class="tab-content">
+                <div class="tab-grid">
+                    <div class="tab-img" style="background-image: url('')"></div>
+                    <div class="price-list">
+                        <div class="price-item"><span>PicoWhitening (UA | Knee | Elbow | Scars) <br><small>(5+1 FREE SESSIONS)</small> - ₱4,999</span> <button class="btn-book-sm" onclick="preSelect('WHITENING & Others', 'PicoWhitening Treatment', 4999)">Book</button></div>
+                        <div class="price-item"><span>Warts Removal <br><small>(UNLIMITED)</small> - ₱999</span> <button class="btn-book-sm" onclick="preSelect('WHITENING & Others', 'Warts Removal', 999)">Book</button></div>
+                        <div class="price-item"><span>Tattoo Laser Removal <br><small>(STARTS AT)</small> - ₱800</span> <button class="btn-book-sm" onclick="preSelect('WHITENING & Others', 'Tattoo Laser Removal', 800)">Book</button></div>
+                        <div class="price-item"><span>Melasma Treatment <br><small>(5+1 FREE SESSIONS)</small> - ₱8,999</span> <button class="btn-book-sm" onclick="preSelect('WHITENING & Others', 'Melasma Treatment', 8999)">Book</button></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="facial" class="tab-content">
+                <div class="tab-grid">
+                    <div class="tab-img" style="background-image: url('')"></div>
+                    <div class="price-list">
+                        <div class="price-item"><span>Basic Facial <br><small>(5+1 FREE SESSIONS)</small> - ₱1,500</span> <button class="btn-book-sm" onclick="preSelect('FACIAL Treatments', 'Basic Facial', 1500)">Book</button></div>
+                        <div class="price-item"><span>Deep Cleansing Facial <br><small>(5+1 FREE SESSIONS)</small> - ₱1,750</span> <button class="btn-book-sm" onclick="preSelect('FACIAL Treatments', 'Deep Cleansing Facial', 1750)">Book</button></div>
+                        <div class="price-item"><span>Acne Control <br><small>(5+1 FREE SESSIONS)</small> - ₱1,875</span> <button class="btn-book-sm" onclick="preSelect('FACIAL Treatments', 'Acne Control', 1875)">Book</button></div>
+                        <div class="price-item"><span>Hydra Facial Treatment <br><small>(5+1 FREE SESSIONS)</small> - ₱3,750</span> <button class="btn-book-sm" onclick="preSelect('FACIAL Treatments', 'Hydra Facial Treatment', 3750)">Book</button></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slimming" class="tab-content">
+                <div class="tab-grid">
+                    <div class="tab-img" style="background-image: url('')"></div>
+                    <div class="price-list">
+                        <div class="price-item"><span>Exilis - Arms <br><small>(5+1 FREE SESSIONS)</small> - ₱2,500</span> <button class="btn-book-sm" onclick="preSelect('SLIMMING Treatment', 'Exilis - Arms', 2500)">Book</button></div>
+                        <div class="price-item"><span>Exilis - Legs <br><small>(5+1 FREE SESSIONS)</small> - ₱3,750</span> <button class="btn-book-sm" onclick="preSelect('SLIMMING Treatment', 'Exilis - Legs', 3750)">Book</button></div>
+                        <div class="price-item"><span>Exilis - Face & Neck <br><small>(5+1 FREE SESSIONS)</small> - ₱3,750</span> <button class="btn-book-sm" onclick="preSelect('SLIMMING Treatment', 'Exilis - Face & Neck', 3750)">Book</button></div>
+                        <div class="price-item"><span>Exilis - Tummy <br><small>(5+1 FREE SESSIONS)</small> - ₱5,000</span> <button class="btn-book-sm" onclick="preSelect('SLIMMING Treatment', 'Exilis - Tummy', 5000)">Book</button></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="nails" class="tab-content">
+                <div class="tab-grid">
+                    <div class="tab-img" style="background-image: url('')"></div>
+                    <div class="price-list">
+                        <div class="price-item"><span>Gel Manicure - ₱299</span> <button class="btn-book-sm" onclick="preSelect('NAILS & LASH Extensions', 'Gel Manicure', 299)">Book</button></div>
+                        <div class="price-item"><span>Gel Pedicure - ₱349</span> <button class="btn-book-sm" onclick="preSelect('NAILS & LASH Extensions', 'Gel Pedicure', 349)">Book</button></div>
+                        <div class="price-item"><span>Soft Gel Extension - ₱599</span> <button class="btn-book-sm" onclick="preSelect('NAILS & LASH Extensions', 'Soft Gel Extension', 599)">Book</button></div>
+                        <div class="price-item"><span>Eyelash Extension - ₱599</span> <button class="btn-book-sm" onclick="preSelect('NAILS & LASH Extensions', 'Eyelash Extension', 599)">Book</button></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="hair" class="tab-content">
+                <div class="tab-grid">
+                    <div class="tab-img" style="background-image: url('')"></div>
+                    <div class="price-list">
+                        <div class="price-item"><span>Rebond + Brazilian <br><small>(Any length + Free Keratin)</small> - ₱1,299</span> <button class="btn-book-sm" onclick="preSelect('HAIR TREATMENT (Packages)', 'Rebond - Brazilian', 1299)">Book</button></div>
+                        <div class="price-item"><span>Hair Color + Brazilian <br><small>(Any length + Free Keratin)</small> - ₱899</span> <button class="btn-book-sm" onclick="preSelect('HAIR TREATMENT (Packages)', 'Hair Color - Brazilian', 899)">Book</button></div>
+                        <div class="price-item"><span>Hair Color + Highlights <br><small>(Any length + Free Keratin)</small> - ₱999</span> <button class="btn-book-sm" onclick="preSelect('HAIR TREATMENT (Packages)', 'Hair Color - Highlights', 999)">Book</button></div>
+                        <div class="price-item"><span>Color + Highlights + Brazilian <br><small>(Any length + Free Keratin)</small> - ₱1,599</span> <button class="btn-book-sm" onclick="preSelect('HAIR TREATMENT (Packages)', 'Hair Color - Highlights - Brazilian', 1599)">Book</button></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="protein" class="tab-content">
+                <div class="tab-grid">
+                    <div class="tab-img" style="background-image: url('')"></div>
+                    <div class="protein-box">
+                        <h3 style="color: var(--gold); margin-bottom: 10px;">PROTEIN STRAIGHTBOND</h3>
+                        <ul style="list-style: none; margin-bottom: 20px;">
+                            <li><i class="fas fa-check color-gold"></i> Smooth, frizz-free hair</li>
+                            <li><i class="fas fa-check color-gold"></i> Adds shine and softness</li>
+                            <li><i class="fas fa-check color-gold"></i> Nourishes damaged hair</li>
+                            <li><i class="fas fa-check color-gold"></i> Volume with straight look</li>
+                            <li><i class="fas fa-check color-gold"></i> Less harsh chemicals</li>
+                        </ul>
+                        <div class="price-list">
+                            <div class="price-item"><span>Any Hair Length - ₱1,499</span> <button class="btn-book-sm" onclick="preSelect('PROTEIN STRAIGHTBOND', 'Any Hair Length', 1499)">Book</button></div>
+                            <div class="price-item"><span>With Hair Color - ₱1,999</span> <button class="btn-book-sm" onclick="preSelect('PROTEIN STRAIGHTBOND', 'With Hair Color', 1999)">Book</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="section-header">
+            <span class="section-tag">Client Reviews</span>
+            <h2>What Our Clients Say</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Best diode hair removal in Batangas! Affordable and effective. Highly recommended!"</p>
+                <div class="client-name">- Maria S.</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Love their facial treatments! My skin has never looked better. Great service!"</p>
+                <div class="client-name">- Ana R.</div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Amazing hair treatment packages! The staff is professional and the place is clean."</p>
+                <div class="client-name">- Jenny L.</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-modern">
+        <div class="section-header">
+            <span class="section-tag">Visuals</span>
+            <h2>Our Studio & Work</h2>
+            <p>See the MyCare Studio difference - Modern facilities, professional results</p>
+        </div>
+        <div class="gallery-masonry">
+            <div class="g-item tall"><img src="" alt="1"></div>
+            <div class="g-item"><img src="" alt="2"></div>
+            <div class="g-item"><img src="" alt="3"></div>
+            <div class="g-item wide"><img src="" alt="4"></div>
+        </div>
+    </section>
+
+    <!-- Call to Action Banner -->
+    <section class="cta-banner">
+        <div class="cta-content">
+            <h2>Ready to Transform Your Look?</h2>
+            <p>Book now and get exclusive 5+1 FREE sessions on all packages!</p>
+            <a href="#book" class="btn-cta">Book Your Appointment Today</a>
+        </div>
+    </section>
+
+    <section id="book" class="booking-area">
+        <div class="booking-container">
+            <div class="booking-header">
+                <h2>Secure Your Slot Today!</h2>
+                <p>20% GCash Down Payment required to confirm appointment.</p>
+                <div class="urgency-text"><i class="fas fa-clock"></i> Limited slots available daily - Book now!</div>
+            </div>
+            <form id="appointmentForm">
+                <div class="form-row">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="form-row">
+                    <select id="mainCategory" onchange="updateSubCategory()" required>
+                        <option value="">Category</option>
+                        <option value="DIODE Hair Removal">DIODE Hair Removal</option>
+                        <option value="WHITENING & Others">WHITENING & Others</option>
+                        <option value="FACIAL Treatments">FACIAL Treatments</option>
+                        <option value="SLIMMING Treatment">SLIMMING Treatment</option>
+                        <option value="NAILS & LASH Extensions">NAILS & LASH Extensions</option>
+                        <option value="HAIR TREATMENT (Packages)">HAIR TREATMENT (Packages)</option>
+                        <option value="PROTEIN STRAIGHTBOND">PROTEIN STRAIGHTBOND</option>
+                    </select>
+                    <select id="subCategory" onchange="calculateDP()" required disabled>
+                        <option value="">Specific Service</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <input type="date" required>
+                    <input type="time" required>
+                </div>
+                <div id="paymentSummary" class="payment-summary" style="display: none;">
+                    <p>Total Price: <span id="totalPrice">₱0</span></p>
+                    <p>Down Payment (20%): <strong id="dpAmount" style="color: var(--gold);">₱0</strong></p>
+                    <div class="gcash-box">
+                        <p><strong>GCash:</strong> 0908-940-2391 (MyCare Studio)</p>
+                        <label>Upload Receipt:</label>
+                        <input type="file" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-confirm">Submit Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer-modern">
+        <div class="footer-grid">
+            <div class="f-brand">
+                <img src="logo.jpg" alt="Footer Logo" class="f-logo">
+                <p>MyCare Studio - Your Beauty Destination</p>
+                <div class="f-socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="f-info">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Namuco, Rosario, Batangas</p>
+                <p><i class="fas fa-phone"></i> 0908-940-2391</p>
+                <p><i class="fas fa-clock"></i> Open Daily: 9AM - 7PM</p>
+            </div>
+            <div class="f-links">
+                <h3>Quick Links</h3>
+                <a href="#about">The Studio</a>
+                <a href="#services">Pricing</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#book">Book Appointment</a>
+            </div>
+        </div>
+        <div class="f-bottom">
+            <p>&copy; 2026 MyCare Studio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
